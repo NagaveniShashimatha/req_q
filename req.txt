@@ -1,0 +1,6 @@
+numpy>=1.22
+pandas>=1.5
+jupyterlab>=4.1
+notebook>=6.5
+ipykernel
+
